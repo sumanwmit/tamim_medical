@@ -259,18 +259,11 @@ export default function Footer() {
             </button>
           </div>
 
-          {/* Developed By WMIT mandatory credit */}
+          {/* WMIT mandatory credit */}
           <p className="flex items-center gap-1.5 text-slate-400 font-medium">
-            Developed by{' '}
-            <a
-              href="https://main.webmakerit.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-emerald-400 font-bold hover:underline inline-flex items-center gap-1"
-            >
-              WMIT
-              <ExternalLink className="w-3 h-3" />
-            </a>
+            {' '}
+            <a href="#" className="wmit-popup-trigger hover:text-white underline transition-colors" target="_blank" rel="noopener noreferrer">Developed by WMIT</a>
+
           </p>
         </div>
       </div>
