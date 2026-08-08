@@ -21,8 +21,8 @@ export const SEO: React.FC<SEOComponentProps> = ({
     '@type': 'Pharmacy',
     'name': 'TAMIM MEDICAL AGENCY',
     'image': 'https://images.unsplash.com/photo-1586015555751-63bb77f4322a?auto=format&fit=crop&w=1000&q=80',
-    '@id': 'https://tamimmedicalagency.com',
-    'url': typeof window !== 'undefined' ? window.location.origin : '',
+    '@id': 'https://tamim-medical.vercel.app',
+    'url': typeof window !== 'undefined' ? window.location.origin : 'https://tamim-medical.vercel.app',
     'telephone': '+919341129901',
     'priceRange': '₹',
     'address': {
